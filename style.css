@@ -214,7 +214,7 @@ header {
 .button {
     display: flex;
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 25px;
     animation: fadeUp .8s var(--ease) 1.35s backwards;
 }
 
@@ -256,7 +256,7 @@ header {
 
 .icon {
     display: flex;
-    gap: 10px;
+    gap: 30px;
     margin-top: 28px;
     animation: fadeUp .8s var(--ease) 1.5s backwards;
 }
@@ -572,6 +572,7 @@ header {
     padding: var(--section-y) var(--side);
 }
 
+
 .skills::before {
     content: "";
     position: absolute;
@@ -589,7 +590,7 @@ header {
     color: rgba(255, 255, 255, .72);
     font-size: 1.1rem;
 }
-
+/* .card-top,.i,h4,p{ align-items: center;} */
 .cards {
     position: relative;
     display: grid;
@@ -604,6 +605,7 @@ header {
     border-radius: 24px 24px 24px 6px;
     padding: 26px;
     transition: transform .35s var(--ease), border-color .3s, background .3s;
+    height: 90%;
 }
 
 .card:hover {
@@ -635,11 +637,13 @@ header {
     font-size: 1.3rem;
     line-height: 1.2;
     color: #fff;
+    
 }
 
-.card-top .level p {
+.card-top .level p  {
     font-size: .9rem;
     color: rgba(255, 255, 255, .65);
+    align-items: center;
 }
 
 .card-bottom {
@@ -673,6 +677,7 @@ header {
 }
 
 /* ============ ASSIGNMENTS ============ */
+
 .Assignment {
     padding: var(--section-y) var(--side);
 }
