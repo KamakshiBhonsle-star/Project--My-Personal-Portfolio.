@@ -1,0 +1,597 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Alex Tepito</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+/* =========================
+   GENERAL RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #e3e3df;
+    color: #111;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    padding: 40px 4%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 36px;
+    text-decoration: none;
+    color: #111;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.navbar nav a {
+    color: #111;
+    text-decoration: none;
+    font-size: 20px;
+    padding-bottom: 8px;
+}
+
+.navbar nav a.active,
+.navbar nav a:hover {
+    border-bottom: 1px solid #111;
+}
+
+.instagram {
+    font-size: 28px !important;
+}
+
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact-section {
+    max-width: 1170px;
+    width: 70%;
+    margin: 235px auto 100px;
+}
+
+
+/* Top Label */
+
+.section-label {
+    display: flex;
+    align-items: center;
+    margin-bottom: 55px;
+}
+
+.section-label span {
+    width: 17%;
+    font-size: 27px;
+    font-style: italic;
+}
+
+.section-label hr {
+    flex: 1;
+    border: none;
+    border-top: 1px solid #222;
+}
+
+
+/* Main Heading */
+
+.contact-section h1 {
+    font-size: clamp(38px, 3.2vw, 52px);
+    font-weight: 400;
+    line-height: 1.4;
+    margin-bottom: 50px;
+}
+
+
+/* Bottom Line */
+
+.bottom-line {
+    border: none;
+    border-top: 1px solid #222;
+    width: 100%;
+}
+
+
+/* Contact Details */
+
+.contact-details {
+    display: grid;
+    grid-template-columns: 17% 35% 1fr;
+    align-items: center;
+    padding-top: 45px;
+}
+
+.contact-details a {
+    color: #111;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.contact-details a:hover {
+    text-decoration: underline;
+}
+
+.contact-details .social-link {
+    font-size: 29px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.main-footer {
+    background: #262424;
+    color: #ffffff;
+
+    padding: 65px 4% 75px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    gap: 50px;
+    position: relative;
+    width: 100%;
+}
+
+
+/* Footer Information */
+
+.footer-info {
+    max-width: 650px;
+}
+
+.footer-info h2 {
+    font-size: 40px;
+    font-weight: 400;
+    margin-bottom: 45px;
+}
+
+.footer-info p {
+    font-size: 20px;
+    line-height: 1.9;
+    font-weight: 400;
+}
+
+
+/* Squarespace Underline */
+
+.footer-info .footer-credit {
+    margin-top: 22px;
+}
+
+.footer-credit a {
+    color: #ffffff;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.footer-credit a:hover {
+    opacity: 0.7;
+}
+
+
+/* Newsletter */
+
+.footer-newsletter {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-top: 28px;
+}
+
+.footer-newsletter input {
+    width: 325px;
+    padding: 25px;
+
+    background: #ffffff;
+    color: #262424;
+
+    border: none;
+    outline: none;
+
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 18px;
+}
+
+.footer-newsletter input::placeholder {
+    color: #aaaaaa;
+}
+
+.footer-newsletter button {
+    padding: 24px 30px;
+
+    background: transparent;
+    color: #ffffff;
+
+    border: 1px solid #ffffff;
+
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 17px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.footer-newsletter button:hover {
+    background: #ffffff;
+    color: #262424;
+}
+
+
+/* Instagram Icon */
+
+.footer-instagram {
+    position: absolute;
+
+    right: 4%;
+    bottom: 28px;
+
+    color: #ffffff;
+    font-size: 27px;
+
+    text-decoration: none;
+}
+
+.footer-instagram:hover {
+    opacity: 0.7;
+}
+
+
+/* =========================
+   TABLET RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    /* Contact */
+
+    .contact-section {
+        width: 85%;
+        margin-top: 170px;
+    }
+
+    .contact-section h1 {
+        font-size: 40px;
+    }
+
+
+    /* Footer */
+
+    .main-footer {
+        flex-direction: column;
+        gap: 25px;
+        padding: 55px 5% 85px;
+    }
+
+    .footer-info {
+        max-width: 100%;
+    }
+
+    .footer-newsletter {
+        margin-top: 10px;
+        flex-wrap: wrap;
+    }
+
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+
+    /* Navbar */
+
+    .navbar {
+        padding: 25px 5%;
+    }
+
+    .logo {
+        font-size: 26px;
+    }
+
+    .navbar nav {
+        gap: 14px;
+    }
+
+    .navbar nav a {
+        font-size: 15px;
+    }
+
+    .instagram {
+        font-size: 21px !important;
+    }
+
+
+    /* Contact Section */
+
+    .contact-section {
+        width: 90%;
+        margin-top: 120px;
+        margin-bottom: 80px;
+    }
+
+    .section-label {
+        margin-bottom: 40px;
+    }
+
+    .section-label span {
+        width: 25%;
+        font-size: 21px;
+    }
+
+    .contact-section h1 {
+        font-size: 32px;
+        line-height: 1.4;
+        margin-bottom: 35px;
+    }
+
+    .contact-details {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding-top: 30px;
+    }
+
+    .contact-details a {
+        font-size: 18px;
+    }
+
+    .contact-details .social-link {
+        font-size: 26px;
+    }
+
+
+    /* Footer */
+
+    .main-footer {
+        padding: 45px 6% 35px;
+        gap: 25px;
+    }
+
+    .footer-info h2 {
+        font-size: 32px;
+        margin-bottom: 28px;
+    }
+
+    .footer-info p {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .footer-newsletter {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .footer-newsletter input,
+    .footer-newsletter button {
+        width: 100%;
+        padding: 19px;
+    }
+
+    .footer-instagram {
+        position: static;
+        margin-top: 5px;
+        font-size: 25px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     NAVBAR
+========================= -->
+
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        Alex Tepito
+    </a>
+
+    <nav>
+
+        <a href="about.html">About</a>
+
+        <a href="contact.html" class="active">Contact</a>
+
+        <a href="https://www.instagram.com/"
+           class="instagram"
+           target="_blank"
+           aria-label="Instagram">
+
+            <i class="fa-brands fa-instagram"></i>
+
+        </a>
+
+    </nav>
+
+</header>
+
+
+<!-- =========================
+     CONTACT SECTION
+========================= -->
+
+<main class="contact-section">
+
+
+    <!-- Top Label -->
+
+    <div class="section-label">
+
+        <span>Contact</span>
+
+        <hr>
+
+    </div>
+
+
+    <!-- Main Heading -->
+
+    <h1>
+
+        Have camera, will travel. Available for assignments,
+        large and small, especially ones that require
+        extensive trekking or extreme weather conditions.
+
+    </h1>
+
+
+    <hr class="bottom-line">
+
+
+    <!-- Contact Details -->
+
+    <div class="contact-details">
+
+        <a href="https://www.instagram.com/"
+           class="social-link"
+           aria-label="Instagram"
+           target="_blank">
+
+            <i class="fa-brands fa-instagram"></i>
+
+        </a>
+
+
+        <a href="mailto:email@example.com">
+
+            email@example.com
+
+        </a>
+
+
+        <a href="tel:+15555555555">
+
+            (555) 555-5555
+
+        </a>
+
+    </div>
+
+</main>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer class="main-footer" id="footer">
+
+
+    <!-- Footer Information -->
+
+    <div class="footer-info">
+
+        <h2>Alex Tepito</h2>
+
+
+        <p>
+
+            My entertaining and infrequent newsletter is full of
+            stories, photography tips and images that don't make
+            it to the blog.
+
+        </p>
+
+
+        <p class="footer-credit">
+
+            Made with
+
+            <a href="https://www.squarespace.com/"
+               target="_blank">
+
+                Squarespace
+
+            </a>
+
+        </p>
+
+    </div>
+
+
+    <!-- Newsletter Form -->
+
+    <form class="footer-newsletter">
+
+        <input
+            type="email"
+            placeholder="Email Address"
+            required
+        >
+
+        <button type="submit">
+
+            Subscribe
+
+        </button>
+
+    </form>
+
+
+    <!-- Instagram Icon -->
+
+    <a href="https://www.instagram.com/"
+       class="footer-instagram"
+       target="_blank"
+       aria-label="Instagram">
+
+        <i class="fa-brands fa-instagram"></i>
+
+    </a>
+
+
+</footer>
+
+
+</body>
+
+</html>
